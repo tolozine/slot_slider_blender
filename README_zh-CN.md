@@ -1,4 +1,4 @@
-# Slot Slider · 图像对比 v0.1.2
+# Slot Slider · 图像对比
 
 用于 Blender 5.2 / 5.3 图片编辑器的本地 A/B 对比插件。独立实现，不包含原 Slot Slider 商业插件的源码或素材。
 
