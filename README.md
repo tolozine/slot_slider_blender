@@ -1,5 +1,5 @@
 
-# Slot Slider · Image Compare v0.1.2
+# Slot Slider · Image Compare 
 
 A local A/B image and render-slot comparison extension for Blender 5.2 / 5.3.
 
