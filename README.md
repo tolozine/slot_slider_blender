@@ -1,7 +1,7 @@
 
 # Slot Slider · Image Compare 
 
-[英文](Readme.md) |  [中文](README_zh-CN.md)
+[English](README.md) |  [中文](README_zh-CN.md)
 
 A local A/B image and render-slot comparison extension for Blender 5.2 / 5.3.
 
