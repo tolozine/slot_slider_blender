@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "slot_slider"
+version = "0.1.2"
+name = "Slot Slider · Image Compare"
+tagline = "Compare frozen render slots and images with a draggable divider"
+maintainer = "BlenderAI"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Render", "Paint"]
+[permissions]
+files = "Read local image snapshots and export PNG or JPEG comparisons"
