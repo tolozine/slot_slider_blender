@@ -1,6 +1,9 @@
 
 # Slot Slider · Image Compare 
 
+<img width="1187" height="938" alt="image" src="https://github.com/user-attachments/assets/52cea284-b23b-4602-ab7f-ae32cfd49385" />
+
+
 [English](README.md) |  [中文](README_zh-CN.md)
 
 A local A/B image and render-slot comparison extension for Blender 5.2 / 5.3.
